@@ -1,0 +1,2 @@
+UPDATE public.profiles SET team_id = '1f8c68b1-6f76-4b65-beb1-ddd6aeaa1130' WHERE id = 'bb3420df-91a9-4258-ab4d-10869e1a9c7b' AND team_id IS NULL;
+UPDATE public.user_roles SET team_id = '1f8c68b1-6f76-4b65-beb1-ddd6aeaa1130' WHERE user_id = 'bb3420df-91a9-4258-ab4d-10869e1a9c7b' AND team_id IS NULL;

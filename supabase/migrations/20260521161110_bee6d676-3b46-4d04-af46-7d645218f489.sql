@@ -1,0 +1,1 @@
+UPDATE public.app_settings SET bitrix_sync_minutes = 0, updated_at = now();

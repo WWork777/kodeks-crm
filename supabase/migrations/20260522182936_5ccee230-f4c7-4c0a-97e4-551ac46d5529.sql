@@ -1,0 +1,17 @@
+REVOKE EXECUTE ON FUNCTION public.list_chats_overview() FROM anon;
+REVOKE EXECUTE ON FUNCTION public.mark_all_chats_read() FROM anon;
+REVOKE EXECUTE ON FUNCTION public.mark_chat_read(uuid) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.join_chat(uuid) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.get_or_create_direct_chat(uuid) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.ensure_team_general_chat(uuid) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.ensure_entity_chat(uuid, chat_kind, text, uuid, text, uuid[]) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.post_system_message(uuid, uuid, text, jsonb) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.create_team_for_current_user(text) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.ensure_profile_for_current_user() FROM anon;
+REVOKE EXECUTE ON FUNCTION public.notify_overdue_tasks(uuid) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.seed_default_crm_stages(uuid) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.is_chat_member(uuid, uuid) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.has_role(uuid, app_role) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.is_admin(uuid) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.get_user_team_id(uuid) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.current_team_id() FROM anon;

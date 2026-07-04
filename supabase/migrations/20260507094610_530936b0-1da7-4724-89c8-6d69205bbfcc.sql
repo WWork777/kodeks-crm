@@ -1,0 +1,1 @@
+ALTER TABLE public.team_invitations ALTER COLUMN team_id SET DEFAULT public.current_team_id();
